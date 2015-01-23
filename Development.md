@@ -1,7 +1,7 @@
 
 #### Development
 
-1. (Fork](http://help.github.com/fork-a-repo/) the official repository: https://github.com/drupalironcamp/campsite-2015
+1. [Fork](http://help.github.com/fork-a-repo/) the official repository: https://github.com/drupalironcamp/campsite-2015
 2. Clone the project to own computer (the USERNAME is a placeholder, please change it for your github username)
      
 	```
