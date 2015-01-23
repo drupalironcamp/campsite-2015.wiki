@@ -38,7 +38,7 @@
 
 8. Repeat the 5-7 steps, as long as there is no ready worked on.
 
-9. Pull down the upstream code (if other people work on this project, the official repository is possible changes).
+9. Pull down the upstream code (if other people work on this project, the official repository is possible changed).
 
 	```
 	$ git fetch upstream
