@@ -51,7 +51,7 @@
 	$ git pull upstream dev
 	```
 
-11. Rebase your branch to dev branch of upstream remote.
+11. Rebase your branch on top of dev branch of the upstream remote.
 
 	```
 	$ git checkout my_feature
